@@ -1,0 +1,6 @@
+git clone https://github.com//strelmar73-lab/my-first-project.git
+cd my-first-project
+echo "Hello world" > index.txt
+git add .
+git commit -m "first commit"
+git push
